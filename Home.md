@@ -5,7 +5,7 @@ BaseModel 是帮助研究者理解 **Base Model、方法、实验、证据边界
 ## 先读什么？OpenEVO 同一研究线的三篇文章
 
 1. [OpenEVO 的参数记忆方法](https://basemodel-preview.vercel.app/research/seed-openevo/study/openevo-methods/) — 了解方法、术语与研究动机。
-2. [学长十问：问题与背景](https://basemodel-preview.vercel.app/research/seed-openevo/study/advisor-questions/) — 搞清楚这项研究要回答哪些问题。
+2. [L 学长十问：问题与背景](https://basemodel-preview.vercel.app/research/seed-openevo/study/advisor-questions/) — 搞清楚这项研究要回答哪些问题。
 3. [我们的回应实验](https://basemodel-preview.vercel.app/research/seed-openevo/study/parameter-memory-results/) — 看目前实际做了什么、证据支持什么、还缺什么。
 
 **导师速读：** 可先看第三篇的速览与问题状态；需要背景时再回到第二篇。**系统学习：** 按上面的 1 → 2 → 3 顺序阅读。三篇文章彼此关联，但不能把计划、工程完成或历史分数写成已经完成的新题科学验证。
